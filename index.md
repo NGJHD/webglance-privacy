@@ -4,7 +4,7 @@ title: Webglance — Privacy Policy
 
 # Webglance — Privacy Policy
 
-_Last updated: 23 September 2026_
+_Last updated: 29 September 2026_
 
 Webglance shows a screenshot of a website you choose in a home-screen
 widget and refreshes it on a schedule you set. This policy explains what the
@@ -26,8 +26,10 @@ storage, and is removed when you delete a widget or uninstall the app:
   the last picture, used only to tell whether the next one is different. It is
   not a picture you could view.
 - **Website cookies** — cookies set by the websites you configure (for example,
-  when you dismiss a site's cookie banner in the app's built-in browser), so
-  those choices are remembered on later refreshes.
+  when you dismiss a site's cookie banner in the app's built-in browser, or
+  sign in to a site there), so those choices are remembered on later
+  refreshes. If you sign in to a site, the app's screenshots of that site are
+  taken signed in.
 
 None of this is sent to the developer or to any third party by the app.
 
