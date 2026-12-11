@@ -4,7 +4,7 @@ title: Webglance — Privacy Policy
 
 # Webglance — Privacy Policy
 
-_Last updated: 29 September 2026_
+_Last updated: 11 December 2026_
 
 Webglance shows a screenshot of a website you choose in a home-screen
 widget and refreshes it on a schedule you set. This policy explains what the
@@ -17,9 +17,10 @@ and the developer receives nothing.**
 All of the following is stored **only on your device**, in the app's private
 storage, and is removed when you delete a widget or uninstall the app:
 
-- **Widget settings** — the website address you enter, the refresh interval,
-  resolution, orientation, desktop mode, crop area, and whether you asked to be
-  notified of changes.
+- **Widget settings** — the website address you enter, the refresh interval
+  and schedule (whether automatic refresh is on, the hours it may run, and
+  the time the refreshes count from), resolution, orientation, desktop mode,
+  crop area, and whether you asked to be notified of changes.
 - **Screenshots** — the most recent capture of each widget's website, and the
   cropped part the widget displays.
 - **A change fingerprint** — a very small, low-resolution grey-scale summary of
