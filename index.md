@@ -4,7 +4,7 @@ title: Webglance — Privacy Policy
 
 # Webglance — Privacy Policy
 
-_Last updated: 11 December 2026_
+_Last updated: 24 December 2026_
 
 Webglance shows a screenshot of a website you choose in a home-screen
 widget and refreshes it on a schedule you set. This policy explains what the
@@ -15,12 +15,15 @@ and the developer receives nothing.**
 ## What the app stores, and where
 
 All of the following is stored **only on your device**, in the app's private
-storage, and is removed when you delete a widget or uninstall the app:
+storage. Deleting a widget removes its settings, screenshots and fingerprint;
+website cookies are shared by all widgets and stay until you uninstall the app,
+which removes everything:
 
 - **Widget settings** — the website address you enter, the refresh interval
   and schedule (whether automatic refresh is on, the hours it may run, and
-  the time the refreshes count from), resolution, orientation, desktop mode,
-  crop area, and whether you asked to be notified of changes.
+  the time the refreshes count from, and whether they wait for Wi-Fi),
+  resolution, orientation, desktop mode, crop area, how the picture fits the
+  widget, and whether you asked to be notified of changes.
 - **Screenshots** — the most recent capture of each widget's website, and the
   cropped part the widget displays.
 - **A change fingerprint** — a very small, low-resolution grey-scale summary of
@@ -59,13 +62,15 @@ there is no push-notification service involved.
 - **Notifications** — only if you turn on change notifications.
 - **Run at startup** — to restart the refresh schedule after the phone reboots.
 - **Network state / wake lock** — used by Android's background-work library to
-  run refreshes reliably.
+  run refreshes reliably, and by the app to tell whether your phone currently
+  lets it use the internet. It does not show which networks you connect to.
 
-The app asks you to set its battery usage to "Unrestricted" so refreshes are
-not delayed by battery optimisation, and — if you use Data Saver — to allow it
-to use data while Data Saver is on, so it can load your websites in the
-background. Both are system settings you change yourself; neither gives the app
-access to your data.
+Some phone settings stop apps from loading anything in the background: Power
+saving, Data Saver, or your phone putting the app to sleep. Only when one of
+them blocks refreshes does the app ask you to change a setting: to set its
+battery usage to "Unrestricted" (or turn Power saving off), or to allow it to
+use data while Data Saver is on. These are system settings you change
+yourself; none of them gives the app access to your data.
 
 ## Children
 
