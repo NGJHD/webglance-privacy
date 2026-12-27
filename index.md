@@ -4,7 +4,7 @@ title: Webglance — Privacy Policy
 
 # Webglance — Privacy Policy
 
-_Last updated: 24 December 2026_
+_Last updated: 27 December 2026_
 
 Webglance shows a screenshot of a website you choose in a home-screen
 widget and refreshes it on a schedule you set. This policy explains what the
@@ -65,12 +65,11 @@ there is no push-notification service involved.
   run refreshes reliably, and by the app to tell whether your phone currently
   lets it use the internet. It does not show which networks you connect to.
 
-Some phone settings stop apps from loading anything in the background: Power
-saving, Data Saver, or your phone putting the app to sleep. Only when one of
-them blocks refreshes does the app ask you to change a setting: to set its
-battery usage to "Unrestricted" (or turn Power saving off), or to allow it to
-use data while Data Saver is on. These are system settings you change
-yourself; none of them gives the app access to your data.
+Phones limit what apps may load in the background. The app therefore asks you to
+set its battery usage to "Unrestricted" ("No restrictions" on some phones) and,
+if you use Data Saver, to allow it to use data while Data Saver is on. These are
+system settings you change yourself; none of them gives the app access to your
+data.
 
 ## Children
 
